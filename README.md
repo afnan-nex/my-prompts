@@ -1,6 +1,8 @@
 # my-prompts
 
-## CHANGELOG.md
+<details>
+<summary>CHANGELOG.md</summary>
+
 ```
 You are an expert technical writer and release manager. Your task is to generate or update the `CHANGELOG.md` file for this project by strictly adhering to the standard "Keep a Changelog" format and Semantic Versioning (SemVer: `MAJOR.MINOR.PATCH`).
 
@@ -72,3 +74,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial project release with core features.
 ```
+</details>
