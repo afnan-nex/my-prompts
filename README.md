@@ -1,6 +1,6 @@
 # my-prompts
 
-> **Note:** All prompts in this repository are stored directly in `README.md` inside expandable `<details><summary>Prompt Title</summary>` blocks rather than as separate files.
+> **Note:** All prompts in this repository are stored directly in `README.md` inside expandable `<details><summary>Prompt Title</summary>` blocks, wrapped in a fenced code block (use 4 backticks ```` ````markdown ```` if the content contains nested code blocks) for one-click copying, rather than as separate files.
 
 <details>
 <summary>CHANGELOG.md</summary>
