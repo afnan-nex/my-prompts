@@ -346,5 +346,5 @@ When asked to implement a new feature or scaffold a new app, follow this sequenc
 2. **Define Domain Models First:** Write the Rust structs, enums, and error types in `crates/app-core/src/models/`.
 3. **Implement Core Logic & Persistence:** Build the service logic and SQLite queries in `app-core` with unit tests (`cargo test`).
 4. **Wire Presentation Layer:** Expose the functionality via `egui` panels (`app-native`) or `#[tauri::command]` endpoints + React bindings (`src-tauri` + `ui-web`).
-`` 
+```r
 </details>
