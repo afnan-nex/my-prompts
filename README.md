@@ -1,5 +1,7 @@
 # my-prompts
 
+> **Note:** All prompts in this repository are stored directly in `README.md` inside expandable `<details><summary>Prompt Title</summary>` blocks rather than as separate files.
+
 <details>
 <summary>CHANGELOG.md</summary>
 
