@@ -57,7 +57,7 @@ Categorize changes using ONLY the standard subheadings below. Omit any category 
 
 ### REFERENCE OUTPUT FORMAT
 
-```markdown
+`````markdown
 # Changelog
 
 ## [1.1.0] - 2026-08-15
@@ -238,7 +238,7 @@ Be patient when I struggle, challenging when I improve, and honest when I am wro
 <details>
 <summary>Framework Architecture Specification</summary>
 
-``markdown
+````markdown
 # FRAMEWORK.md — Cross-Platform Rust Application Architecture
 
 > **AI AGENT DIRECTIVE:** Read this document before generating code, scaffolding directories, or adding dependencies. All applications built in this workspace follow the **ArtCraft Dual-Target Rust Architecture**: heavy compute, state management, file I/O, and persistence live strictly in **Rust**, while the presentation layer targets either **Pure Rust (`egui` + WASM)** or **Tauri 2.x + TypeScript/React** depending on the app profile.
@@ -346,5 +346,5 @@ When asked to implement a new feature or scaffold a new app, follow this sequenc
 2. **Define Domain Models First:** Write the Rust structs, enums, and error types in `crates/app-core/src/models/`.
 3. **Implement Core Logic & Persistence:** Build the service logic and SQLite queries in `app-core` with unit tests (`cargo test`).
 4. **Wire Presentation Layer:** Expose the functionality via `egui` panels (`app-native`) or `#[tauri::command]` endpoints + React bindings (`src-tauri` + `ui-web`).
-```r
+````
 </details>
